@@ -1,0 +1,16 @@
+tradeforge/
+│
+├── app.py
+│
+├── tradeforge/
+│   ├── __init__.py
+│   ├── backtest.py
+│   └── data.py
+│
+├── data/
+│   └── sample_nifty.csv
+│
+├── requirements.txt
+├── README.md
+├── LICENSE
+└── .gitignore
